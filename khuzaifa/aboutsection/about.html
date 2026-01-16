@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title>Pet Paradise - Order Now</title>
+    <link rel="stylesheet" href="/aboutsection/about.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Mobile Menu Toggle -->
+    <div class="mobile-menu-toggle" id="mobileMenuToggle">
+        <i class="fas fa-bars"></i>
+    </div>
+
+    <div class="container">
+        <header class="header">
+            <div class="header-content">
+                <h1><i class="fas fa-paw"></i> <span class="logo-text">Pet Paradise</span></h1>
+                <p class="tagline">Find Your Perfect Furry Friend</p>
+                
+                <!-- Cart Icon -->
+                <div class="header-cart" id="headerCart">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </div>
+            </div>
+            
+            <!-- Mobile Currency Selector -->
+            <div class="mobile-currency-selector">
+                <select id="mobileCurrencySelect">
+                    <option value="USD">USD</option>
+                    <option value="EUR">EUR</option>
+                    <option value="GBP">GBP</option>
+                    <option value="JPY">JPY</option>
+                    <option value="CAD">CAD</option>
+                </select>
+            </div>
+        </header>
+
+        <!-- Mobile Navigation -->
+        <nav class="mobile-nav" id="mobileNav">
+            <a href="#pets"><i class="fas fa-paw"></i> <span>Pets</span></a>
+            <a href="#currency"><i class="fas fa-money-bill"></i> <span>Currency</span></a>
+            <a href="#order"><i class="fas fa-shopping-cart"></i> <span>Order</span></a>
+            <a href="#help"><i class="fas fa-question-circle"></i> <span>Help</span></a>
+        </nav>
+
+        <main class="main-content">
+            <section class="order-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-shopping-cart"></i> Order Your Pet Now</h2>
+                    <p>Select your favorite pet, choose quantity, and see prices in different currencies</p>
+                </div>
+
+                <!-- Pet Selection Cards -->
+                <div class="pets-container" id="pets">
+                    <!-- Pet Card 1 -->
+                    <div class="pet-card" data-id="1">
+                        <div class="pet-image">
+                            <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Golden Retriever" loading="lazy">
+                            <div class="pet-badge"><i class="fas fa-star"></i> Popular</div>
+                            <div class="mobile-price-badge">$800</div>
+                        </div>
+                        <div class="pet-info">
+                            <h3 class="pet-name"><i class="fas fa-dog"></i> Golden Retriever</h3>
+                            <div class="pet-breed"><i class="fas fa-dna"></i> Labrador Family</div>
+                            <div class="pet-details">
+                                <span class="pet-age"><i class="fas fa-birthday-cake"></i> 3 months</span>
+                                <span class="pet-vaccinated"><i class="fas fa-shield-alt"></i> Vaccinated</span>
+                            </div>
+                            <div class="pet-description">
+                                <i class="fas fa-heart"></i> Friendly, intelligent, and devoted. Perfect for families.
+                            </div>
+                        </div>
+                        <div class="pet-controls">
+                            <div class="quantity-control">
+                                <button class="qty-btn minus" aria-label="Decrease quantity"><i class="fas fa-minus"></i></button>
+                                <input type="number" class="quantity" value="1" min="1" max="5" aria-label="Quantity">
+                                <button class="qty-btn plus" aria-label="Increase quantity"><i class="fas fa-plus"></i></button>
+                            </div>
+                            <div class="price-display">
+                                <div class="base-price">$800</div>
+                                <div class="per-pet">per pet</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pet Card 2 -->
+                    <div class="pet-card" data-id="2">
+                        <div class="pet-image">
+                            <img src="https://images.unsplash.com/photo-1543852786-1cf6624b9987?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Siamese Cat" loading="lazy">
+                            <div class="pet-badge"><i class="fas fa-crown"></i> Exotic</div>
+                            <div class="mobile-price-badge">$600</div>
+                        </div>
+                        <div class="pet-info">
+                            <h3 class="pet-name"><i class="fas fa-cat"></i> Siamese Cat</h3>
+                            <div class="pet-breed"><i class="fas fa-dna"></i> Oriental Shorthair</div>
+                            <div class="pet-details">
+                                <span class="pet-age"><i class="fas fa-birthday-cake"></i> 2 months</span>
+                                <span class="pet-vaccinated"><i class="fas fa-shield-alt"></i> Vaccinated</span>
+                            </div>
+                            <div class="pet-description">
+                                <i class="fas fa-heart"></i> Vocal, affectionate, and intelligent with striking blue eyes.
+                            </div>
+                        </div>
+                        <div class="pet-controls">
+                            <div class="quantity-control">
+                                <button class="qty-btn minus" aria-label="Decrease quantity"><i class="fas fa-minus"></i></button>
+                                <input type="number" class="quantity" value="1" min="1" max="5" aria-label="Quantity">
+                                <button class="qty-btn plus" aria-label="Increase quantity"><i class="fas fa-plus"></i></button>
+                            </div>
+                            <div class="price-display">
+                                <div class="base-price">$600</div>
+                                <div class="per-pet">per pet</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pet Card 3 -->
+                    <div class="pet-card" data-id="3">
+                        <div class="pet-image">
+                            <img src="https://images.unsplash.com/photo-1596273315327-5f0596124c6f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Parakeet" loading="lazy">
+                            <div class="pet-badge"><i class="fas fa-feather"></i> Bird</div>
+                            <div class="mobile-price-badge">$120</div>
+                        </div>
+                        <div class="pet-info">
+                            <h3 class="pet-name"><i class="fas fa-dove"></i> Parakeet</h3>
+                            <div class="pet-breed"><i class="fas fa-dna"></i> Budgerigar</div>
+                            <div class="pet-details">
+                                <span class="pet-age"><i class="fas fa-birthday-cake"></i> 6 months</span>
+                                <span class="pet-vaccinated"><i class="fas fa-shield-alt"></i> Vaccinated</span>
+                            </div>
+                            <div class="pet-description">
+                                <i class="fas fa-heart"></i> Colorful, social, and can mimic human speech. Perfect for apartments.
+                            </div>
+                        </div>
+                        <div class="pet-controls">
+                            <div class="quantity-control">
+                                <button class="qty-btn minus" aria-label="Decrease quantity"><i class="fas fa-minus"></i></button>
+                                <input type="number" class="quantity" value="1" min="1" max="10" aria-label="Quantity">
+                                <button class="qty-btn plus" aria-label="Increase quantity"><i class="fas fa-plus"></i></button>
+                            </div>
+                            <div class="price-display">
+                                <div class="base-price">$120</div>
+                                <div class="per-pet">per pet</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pet Card 4 -->
+                    <div class="pet-card" data-id="4">
+                        <div class="pet-image">
+                            <img src="https://images.unsplash.com/photo-1561996107-8a0a2b8b2b5e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Hamster" loading="lazy">
+                            <div class="pet-badge"><i class="fas fa-home"></i> Small Pet</div>
+                            <div class="mobile-price-badge">$40</div>
+                        </div>
+                        <div class="pet-info">
+                            <h3 class="pet-name"><i class="fas fa-paw"></i> Syrian Hamster</h3>
+                            <div class="pet-breed"><i class="fas fa-dna"></i> Golden Hamster</div>
+                            <div class="pet-details">
+                                <span class="pet-age"><i class="fas fa-birthday-cake"></i> 1 month</span>
+                                <span class="pet-vaccinated"><i class="fas fa-shield-alt"></i> Vaccinated</span>
+                            </div>
+                            <div class="pet-description">
+                                <i class="fas fa-heart"></i> Nocturnal, solitary, and easy to care for. Great for children.
+                            </div>
+                        </div>
+                        <div class="pet-controls">
+                            <div class="quantity-control">
+                                <button class="qty-btn minus" aria-label="Decrease quantity"><i class="fas fa-minus"></i></button>
+                                <input type="number" class="quantity" value="1" min="1" max="8" aria-label="Quantity">
+                                <button class="qty-btn plus" aria-label="Increase quantity"><i class="fas fa-plus"></i></button>
+                            </div>
+                            <div class="price-display">
+                                <div class="base-price">$40</div>
+                                <div class="per-pet">per pet</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pet Card 5 - German Shepherd -->
+                    <div class="pet-card" data-id="5">
+                        <div class="pet-image">
+                            <img src="https://images.unsplash.com/photo-1583512603805-3cc6b41f3edb?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="German Shepherd" loading="lazy">
+                            <div class="pet-badge"><i class="fas fa-shield-alt"></i> Guard Dog</div>
+                            <div class="mobile-price-badge">$900</div>
+                        </div>
+                        <div class="pet-info">
+                            <h3 class="pet-name"><i class="fas fa-dog"></i> German Shepherd</h3>
+                            <div class="pet-breed"><i class="fas fa-dna"></i> Shepherd Family</div>
+                            <div class="pet-details">
+                                <span class="pet-age"><i class="fas fa-birthday-cake"></i> 4 months</span>
+                                <span class="pet-vaccinated"><i class="fas fa-shield-alt"></i> Vaccinated</span>
+                            </div>
+                            <div class="pet-description">
+                                <i class="fas fa-heart"></i> Loyal, confident, and courageous. Excellent working dog.
+                            </div>
+                        </div>
+                        <div class="pet-controls">
+                            <div class="quantity-control">
+                                <button class="qty-btn minus" aria-label="Decrease quantity"><i class="fas fa-minus"></i></button>
+                                <input type="number" class="quantity" value="1" min="1" max="5" aria-label="Quantity">
+                                <button class="qty-btn plus" aria-label="Increase quantity"><i class="fas fa-plus"></i></button>
+                            </div>
+                            <div class="price-display">
+                                <div class="base-price">$900</div>
+                                <div class="per-pet">per pet</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pet Card 6 - Persian Cat -->
+                    <div class="pet-card" data-id="6">
+                        <div class="pet-image">
+                            <img src="https://images.unsplash.com/photo-1513360371669-4adf3dd7dff8?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Persian Cat" loading="lazy">
+                            <div class="pet-badge"><i class="fas fa-crown"></i> Luxury</div>
+                            <div class="mobile-price-badge">$750</div>
+                        </div>
+                        <div class="pet-info">
+                            <h3 class="pet-name"><i class="fas fa-cat"></i> Persian Cat</h3>
+                            <div class="pet-breed"><i class="fas fa-dna"></i> Longhair</div>
+                            <div class="pet-details">
+                                <span class="pet-age"><i class="fas fa-birthday-cake"></i> 3 months</span>
+                                <span class="pet-vaccinated"><i class="fas fa-shield-alt"></i> Vaccinated</span>
+                            </div>
+                            <div class="pet-description">
+                                <i class="fas fa-heart"></i> Calm, gentle, and elegant with long, flowing coat.
+                            </div>
+                        </div>
+                        <div class="pet-controls">
+                            <div class="quantity-control">
+                                <button class="qty-btn minus" aria-label="Decrease quantity"><i class="fas fa-minus"></i></button>
+                                <input type="number" class="quantity" value="1" min="1" max="5" aria-label="Quantity">
+                                <button class="qty-btn plus" aria-label="Increase quantity"><i class="fas fa-plus"></i></button>
+                            </div>
+                            <div class="price-display">
+                                <div class="base-price">$750</div>
+                                <div class="per-pet">per pet</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pet Card 7 - Rabbit -->
+                    <div class="pet-card" data-id="7">
+                        <div class="pet-image">
+                            <img src="https://images.unsplash.com/photo-1556838803-cc94986cb631?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Rabbit" loading="lazy">
+                            <div class="pet-badge"><i class="fas fa-carrot"></i> Herbivore</div>
+                            <div class="mobile-price-badge">$150</div>
+                        </div>
+                        <div class="pet-info">
+                            <h3 class="pet-name"><i class="fas fa-rabbit"></i> Holland Lop Rabbit</h3>
+                            <div class="pet-breed"><i class="fas fa-dna"></i> Lop Family</div>
+                            <div class="pet-details">
+                                <span class="pet-age"><i class="fas fa-birthday-cake"></i> 2 months</span>
+                                <span class="pet-vaccinated"><i class="fas fa-shield-alt"></i> Vaccinated</span>
+                            </div>
+                            <div class="pet-description">
+                                <i class="fas fa-heart"></i> Gentle, intelligent, and social with adorable floppy ears.
+                            </div>
+                        </div>
+                        <div class="pet-controls">
+                            <div class="quantity-control">
+                                <button class="qty-btn minus" aria-label="Decrease quantity"><i class="fas fa-minus"></i></button>
+                                <input type="number" class="quantity" value="1" min="1" max="6" aria-label="Quantity">
+                                <button class="qty-btn plus" aria-label="Increase quantity"><i class="fas fa-plus"></i></button>
+                            </div>
+                            <div class="price-display">
+                                <div class="base-price">$150</div>
+                                <div class="per-pet">per pet</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pet Card 8 - Guinea Pig -->
+                    <div class="pet-card" data-id="8">
+                        <div class="pet-image">
+                            <img src="https://images.unsplash.com/photo-1579168765467-3b235f938439?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Guinea Pig" loading="lazy">
+                            <div class="pet-badge"><i class="fas fa-users"></i> Social</div>
+                            <div class="mobile-price-badge">$80</div>
+                        </div>
+                        <div class="pet-info">
+                            <h3 class="pet-name"><i class="fas fa-paw"></i> Guinea Pig</h3>
+                            <div class="pet-breed"><i class="fas fa-dna"></i> Cavy</div>
+                            <div class="pet-details">
+                                <span class="pet-age"><i class="fas fa-birthday-cake"></i> 2 months</span>
+                                <span class="pet-vaccinated"><i class="fas fa-shield-alt"></i> Vaccinated</span>
+                            </div>
+                            <div class="pet-description">
+                                <i class="fas fa-heart"></i> Sociable, vocal, and great with children. Loves companionship.
+                            </div>
+                        </div>
+                        <div class="pet-controls">
+                            <div class="quantity-control">
+                                <button class="qty-btn minus" aria-label="Decrease quantity"><i class="fas fa-minus"></i></button>
+                                <input type="number" class="quantity" value="1" min="1" max="8" aria-label="Quantity">
+                                <button class="qty-btn plus" aria-label="Increase quantity"><i class="fas fa-plus"></i></button>
+                            </div>
+                            <div class="price-display">
+                                <div class="base-price">$80</div>
+                                <div class="per-pet">per pet</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pet Card 9 - Goldfish -->
+                    <div class="pet-card" data-id="9">
+                        <div class="pet-image">
+                            <img src="https://images.unsplash.com/photo-1535591273668-578e31182c4f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Goldfish" loading="lazy">
+                            <div class="pet-badge"><i class="fas fa-water"></i> Aquatic</div>
+                            <div class="mobile-price-badge">$25</div>
+                        </div>
+                        <div class="pet-info">
+                            <h3 class="pet-name"><i class="fas fa-fish"></i> Fancy Goldfish</h3>
+                            <div class="pet-breed"><i class="fas fa-dna"></i> Carassius</div>
+                            <div class="pet-details">
+                                <span class="pet-age"><i class="fas fa-birthday-cake"></i> 4 months</span>
+                                <span class="pet-vaccinated"><i class="fas fa-shield-alt"></i> Healthy</span>
+                            </div>
+                            <div class="pet-description">
+                                <i class="fas fa-heart"></i> Beautiful, peaceful, and low maintenance. Perfect for aquariums.
+                            </div>
+                        </div>
+                        <div class="pet-controls">
+                            <div class="quantity-control">
+                                <button class="qty-btn minus" aria-label="Decrease quantity"><i class="fas fa-minus"></i></button>
+                                <input type="number" class="quantity" value="1" min="1" max="15" aria-label="Quantity">
+                                <button class="qty-btn plus" aria-label="Increase quantity"><i class="fas fa-plus"></i></button>
+                            </div>
+                            <div class="price-display">
+                                <div class="base-price">$25</div>
+                                <div class="per-pet">per pet</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Currency Section -->
+                <div class="currency-section" id="currency">
+                    <div class="currency-header">
+                        <h3><i class="fas fa-money-bill-wave"></i> Select Currency</h3>
+                        <p>View prices in your preferred currency</p>
+                    </div>
+                    
+                    <div class="currency-selector">
+                        <select id="currencySelect" class="currency-dropdown" aria-label="Select Currency">
+                            <option value="USD">US Dollar (USD)</option>
+                            <option value="EUR">Euro (EUR)</option>
+                            <option value="GBP">British Pound (GBP)</option>
+                            <option value="JPY">Japanese Yen (JPY)</option>
+                            <option value="CAD">Canadian Dollar (CAD)</option>
+                            <option value="AUD">Australian Dollar (AUD)</option>
+                            <option value="INR">Indian Rupee (INR)</option>
+                            <option value="CNY">Chinese Yuan (CNY)</option>
+                            <option value="AED">UAE Dirham (AED)</option>
+                            <option value="SAR">Saudi Riyal (SAR)</option>
+                        </select>
+                        <button id="updateCurrency" class="currency-btn" aria-label="Update Prices">
+                            <i class="fas fa-sync-alt"></i> <span class="btn-text">Update Prices</span>
+                        </button>
+                    </div>
+
+                    <!-- Currency Prices Table -->
+                    <div class="currency-table-container">
+                        <div class="table-scroll-wrapper">
+                            <table class="currency-table" id="currencyTable">
+                                <thead>
+                                    <tr>
+                                        <th>Currency</th>
+                                        <th>Code</th>
+                                        <th>Golden Retriever</th>
+                                        <th>Siamese Cat</th>
+                                        <th>Parakeet</th>
+                                        <th>Hamster</th>
+                                        <th>German Shepherd</th>
+                                        <th>Persian Cat</th>
+                                        <th>Rabbit</th>
+                                        <th>Guinea Pig</th>
+                                        <th>Goldfish</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="currencyTableBody">
+                                    <!-- Filled by JavaScript -->
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="table-note">
+                            <i class="fas fa-info-circle"></i> Prices are per pet. Shipping and taxes additional.
+                        </div>
+                    </div>
+
+                    <!-- Mobile Currency Switcher -->
+                    <div class="mobile-currency-switcher">
+                        <div class="switcher-header">
+                            <h4>Quick Currency View</h4>
+                            <p>Tap to see prices</p>
+                        </div>
+                        <div class="currency-buttons" id="mobileCurrencyButtons">
+                            <!-- Filled by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Order Summary -->
+                <div class="order-summary" id="order">
+                    <div class="summary-header">
+                        <h3><i class="fas fa-file-invoice-dollar"></i> Order Summary</h3>
+                        <button class="summary-toggle" id="summaryToggle" aria-label="Toggle order summary">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="summary-content" id="summaryContent">
+                        <div class="selected-pets" id="selectedPets">
+                            <!-- Filled by JavaScript -->
+                        </div>
+                        
+                        <div class="summary-totals">
+                            <div class="total-row">
+                                <span>Subtotal:</span>
+                                <span id="subtotal">$0.00</span>
+                            </div>
+                            <div class="total-row">
+                                <span>Shipping:</span>
+                                <span id="shipping">$50.00</span>
+                            </div>
+                            <div class="total-row">
+                                <span>Tax (10%):</span>
+                                <span id="tax">$0.00</span>
+                            </div>
+                            <div class="total-row grand-total">
+                                <span>Total:</span>
+                                <span id="grandTotal">$0.00</span>
+                            </div>
+                        </div>
+                        
+                        <div class="summary-actions">
+                            <button class="btn-order" id="orderNowBtn" aria-label="Place Order">
+                                <i class="fas fa-shopping-bag"></i> <span class="btn-text">Order Now</span>
+                            </button>
+                            <button class="btn-clear" id="clearCartBtn" aria-label="Clear Cart">
+                                <i class="fas fa-trash"></i> <span class="btn-text">Clear All</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mobile Floating Action Button -->
+                <div class="mobile-fab" id="mobileFab">
+                    <div class="fab-content">
+                        <span class="fab-text" id="fabText">Cart: $0.00</span>
+                        <button class="fab-btn" id="fabOrderBtn" aria-label="Quick Order">
+                            <i class="fas fa-bolt"></i>
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Help Section -->
+            <section class="help-section" id="help">
+                <h3><i class="fas fa-question-circle"></i> Need Help?</h3>
+                <div class="help-grid">
+                    <div class="help-item">
+                        <i class="fas fa-shipping-fast"></i>
+                        <h4>Free Shipping</h4>
+                        <p>On orders over $500</p>
+                    </div>
+                    <div class="help-item">
+                        <i class="fas fa-shield-alt"></i>
+                        <h4>Health Guarantee</h4>
+                        <p>30-day health guarantee</p>
+                    </div>
+                    <div class="help-item">
+                        <i class="fas fa-headset"></i>
+                        <h4>24/7 Support</h4>
+                        <p>Call 1-800-PET-LOVE</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Pet Paradise</h4>
+                    <p>Your trusted pet companion since 2010</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: info@petparadise.com</p>
+                    <p>Phone: 1-800-PET-LOVE</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bar">
+                <p>© 2024 Pet Paradise. All rights reserved. | <i class="fas fa-heart"></i> Pets make life better!</p>
+                <p class="disclaimer">All pets are responsibly bred, vaccinated, and come with health certificates.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Order Confirmation Modal -->
+    <div class="modal" id="orderModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h2>Order Confirmed!</h2>
+            <p id="orderDetails">Your order has been successfully placed.</p>
+            <div class="modal-actions">
+                <button class="btn-modal" id="printReceiptBtn">
+                    <i class="fas fa-print"></i> Print Receipt
+                </button>
+                <button class="btn-modal" id="closeModalBtn">
+                    Continue Shopping
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="sidebar-header">
+            <h3>Your Cart</h3>
+            <button class="close-sidebar" id="closeSidebar">&times;</button>
+        </div>
+        <div class="sidebar-content" id="sidebarContent">
+            <!-- Filled by JavaScript -->
+        </div>
+        <div class="sidebar-footer">
+            <button class="btn-order" id="sidebarOrderBtn">
+                <i class="fas fa-shopping-bag"></i> Checkout
+            </button>
+        </div>
+    </div>
+
+    <!-- JavaScript Files -->
+    <script src="/aboutsection/about.js"></script>
+</body>
+</html>
